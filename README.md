@@ -41,10 +41,10 @@
 
 | Project | Stack | Highlights |
 |---|---|---|
-| [🤖 ARMS – Automated Recruitment Management System](https://github.com/hebaelsheikh/ARMS) | ASP.NET Core · Angular · SQL Server · Azure | 35% efficiency gain · GDPR compliant |
-| [🛒 E-Commerce API Platform](https://github.com/hebaelsheikh/ecommerce-api) | .NET 8 · React/Angular · JWT · EF Core | Full shopping workflow · Admin dashboard |
-| [📊 Financial Analytics & Forecasting Platform](https://github.com/hebaelsheikh/financial-analytics) | ASP.NET Core · React · SQL Server · Financial APIs | 12-month forecasting · Investment readiness |
-| [🏗️ Digital Transformation & Solution Architecture](https://github.com/hebaelsheikh/digital-transformation) | Microservices · Azure · Redis · BPMN 2.0 | $135K ROI · 70% cycle time reduction |
+| [🤖 ARMS – Automated Recruitment Management System](https://github.com/HebaSheikh/ARMS) | ASP.NET Core · Angular · SQL Server · Azure | 35% efficiency gain · GDPR compliant |
+| [🛒 E-Commerce API Platform](https://github.com/HebaSheikh/ecommerce-api) | .NET 8 · React/Angular · JWT · EF Core | Full shopping workflow · Admin dashboard |
+| [📊 Financial Analytics & Forecasting Platform](https://github.com/HebaSheikh/financial-analytics) | ASP.NET Core · React · SQL Server · Financial APIs | 12-month forecasting · Investment readiness |
+| [🏗️ Digital Transformation & Solution Architecture](https://github.com/HebaSheikh/digital-transformation) | Microservices · Azure · Redis · BPMN 2.0 | $135K ROI · 70% cycle time reduction |
 
 ---
 
@@ -60,8 +60,8 @@
 
 ## 📈 GitHub Stats
 
-![Heba's GitHub Stats](https://github-readme-stats.vercel.app/api?username=hebaelsheikh&show_icons=true&theme=default&hide_border=true)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=hebaelsheikh&layout=compact&hide_border=true)
+![Heba's GitHub Stats](https://github-readme-stats.vercel.app/api?username=HebaSheikh&show_icons=true&theme=default&hide_border=true)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=HebaSheikh&layout=compact&hide_border=true)
 
 ---
 
