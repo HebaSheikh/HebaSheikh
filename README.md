@@ -1,6 +1,6 @@
 # Hi, I'm Heba Elsheikh 👋
 
-### Full-Stack .NET Developer & Solution Architect
+### Business Solutions | .NET Developer
 
 > Bridging business strategy and technology with **7+ years of experience** across business, HR and accounting.  
 > Specializing in the Microsoft .NET Core ecosystem — building scalable solutions that drive measurable results.
