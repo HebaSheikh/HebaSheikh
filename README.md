@@ -2,7 +2,7 @@
 
 ### Business Solutions | .NET Developer
 
-> Bridging business strategy and technology with **7+ years of experience** across business, HR and accounting.  
+> Bridging business strategy and technology with **7+ years of experience** across business.  
 > Specializing in the Microsoft .NET Core ecosystem — building scalable solutions that drive measurable results.
 
 ---
