@@ -11,22 +11,25 @@ I am working through .NET properly, one project at a time: C# fundamentals first
 
 ## Projects
 
-| Project | What it is |
-| --- | --- |
-| [payroll-engine](https://github.com/HebaSheikh/payroll-engine) | A payroll engine in C#: contracts and attendance in, payslips out (overtime, absence, lateness, insurance, progressive tax). Layered solution, 23 tests, and a live browser demo. Rates are illustrative placeholders and the staff data is fictional. |
-| [ecommerce-api](https://github.com/HebaSheikh/ecommerce-api) | E-commerce REST API on .NET 8 with EF Core and JWT, plus a React storefront and admin dashboard. Payments are simulated. |
-| [Tharaa-API](https://github.com/HebaSheikh/Tharaa-API) | Clean-architecture practice API for an e-commerce backend: layers, DTOs, JWT, Swagger. |
-| [ARMS](https://github.com/HebaSheikh/ARMS) | Architecture model of an automated recruitment management system (ASP.NET Core, Angular, SQL Server). A design study with sample data, not a deployed client system. |
-| [financial-analytics](https://github.com/HebaSheikh/financial-analytics) | Architecture model of a financial analytics and forecasting platform (ASP.NET Core, React, SQL Server). Sample data. |
-| [digital-transformation](https://github.com/HebaSheikh/digital-transformation) | A written architecture case study: microservices, messaging and BPMN process design. Documentation, not running code. |
-| [Tharaa-Commerce-Frontend](https://github.com/HebaSheikh/Tharaa-Commerce-Frontend) | Frontend mockup for the Tharaa store. |
+Four finished projects, each with tests, CI, and a demo that runs in the browser:
+
+- **[payroll-engine](https://github.com/HebaSheikh/payroll-engine)** — a payroll engine in C# (ASP.NET Core, EF Core, xUnit): a monthly contract and an attendance sheet go in, a payslip comes out, with overtime, absence, lateness, insurance and progressive tax worked out line by line. Blazor WebAssembly demo: [hebasheikh.github.io/payroll-engine](https://hebasheikh.github.io/payroll-engine/). Rates are illustrative placeholders and the staff data is fictional.
+- **[ecommerce-api](https://github.com/HebaSheikh/ecommerce-api)** — an e-commerce REST API on .NET 8 (ASP.NET Core, EF Core, JWT) with a React storefront and admin dashboard. The [demo](https://hebasheikh.github.io/ecommerce-api/) is the real React app running on an in-browser mock of the API, so payments are simulated and nothing leaves your browser.
+- **[financial-analytics](https://github.com/HebaSheikh/financial-analytics)** — financial analytics in C# (ASP.NET Core, EF Core, xUnit): ratios, a 12-month cash-flow forecast and an investment-readiness score. Blazor WebAssembly demo: [hebasheikh.github.io/financial-analytics](https://hebasheikh.github.io/financial-analytics/). Sample data.
+- **[ARMS](https://github.com/HebaSheikh/ARMS)** — a recruitment engine in C# (ASP.NET Core, EF Core, xUnit): pipeline rules, funnel conversion, time-to-fill and GDPR retention. Blazor WebAssembly demo: [hebasheikh.github.io/ARMS](https://hebasheikh.github.io/ARMS/). Sample data.
+
+Older work in this account:
+
+- **[Tharaa-API](https://github.com/HebaSheikh/Tharaa-API)** — a clean-architecture practice API for an e-commerce backend: layers, DTOs, JWT, Swagger.
+- **[digital-transformation](https://github.com/HebaSheikh/digital-transformation)** — a written architecture case study: microservices, messaging and BPMN process design. Documentation, not running code.
+- **[Tharaa-Commerce-Frontend](https://github.com/HebaSheikh/Tharaa-Commerce-Frontend)** — a frontend mockup for the Tharaa store.
 
 ## Where I'm coming from
 
 - Master's researcher in economics (in progress), Faculty of Commerce.
 - Years of work across accounting, customer service, recruitment and HR coordination, and small-team management.
 - Comfortable with Excel, business analysis, requirements writing, and Arabic/English content.
-- Currently working with C#, ASP.NET Core, SQL Server, EF Core and automated tests.
+- Currently working with C#, ASP.NET Core, Blazor WebAssembly, EF Core and automated tests.
 
 ## Contact
 
