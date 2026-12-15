@@ -24,6 +24,13 @@ Older work in this account:
 - **[digital-transformation](https://github.com/HebaSheikh/digital-transformation)** — a written architecture case study: microservices, messaging and BPMN process design. Documentation, not running code.
 - **Tharaa-Commerce-Frontend** — a frontend mockup for the Tharaa store. Private repository: the link is available on request, and I am happy to walk through it.
 
+## Front-end work samples
+
+Two Arabic (right-to-left) front-end builds, kept as work samples rather than client work: the brand names, the copy and the prices are invented, and neither is a real business.
+
+- **[ulfah-services](https://github.com/HebaSheikh/ulfah-services)** — a multi-page site for a fictional Riyadh air-conditioning and appliance maintenance company: services, how a visit works, the neighbourhoods it covers, and a contact page. Live: [hebasheikh.github.io/ulfah-services](https://hebasheikh.github.io/ulfah-services/).
+- **[sufra-kitchen](https://github.com/HebaSheikh/sufra-kitchen)** — a single-page ordering experience for a fictional Cairo home kitchen: a menu by meal, a cart with an order summary, delivery hours and pickup. Live: [hebasheikh.github.io/sufra-kitchen](https://hebasheikh.github.io/sufra-kitchen/).
+
 ## Where I'm coming from
 
 - Master's researcher in economics (in progress), Faculty of Commerce.
