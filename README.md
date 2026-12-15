@@ -20,7 +20,7 @@ Four finished projects, each with tests, CI, and a demo that runs in the browser
 
 Older work in this account:
 
-- **[Tharaa-API](https://github.com/HebaSheikh/Tharaa-API)** — a clean-architecture practice API for an e-commerce backend: layers, DTOs, JWT, Swagger.
+- **Tharaa-API** — a clean-architecture practice API for an e-commerce backend: layers, DTOs, JWT, Swagger. Private repository: the link is available on request, and I am happy to walk through it.
 - **[digital-transformation](https://github.com/HebaSheikh/digital-transformation)** — a written architecture case study: microservices, messaging and BPMN process design. Documentation, not running code.
 - **Tharaa-Commerce-Frontend** — a frontend mockup for the Tharaa store. Private repository: the link is available on request, and I am happy to walk through it.
 
