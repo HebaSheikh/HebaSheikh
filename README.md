@@ -41,7 +41,7 @@ Two Arabic (right-to-left) front-end builds, kept as work samples rather than cl
 ## Contact
 
 - Portfolio: https://v0-hebaelsheikh.vercel.app/
-- CV: https://v0-hebaelsheikh.vercel.app/cv/Heba_Elsheikh_CV_General.pdf
+- CV: [PDF download](https://v0-hebaelsheikh.vercel.app/cv/Heba_Elsheikh_CV_General.pdf)
 - LinkedIn: https://www.linkedin.com/in/hebaelsheikh
 
 I am open to remote work in HR operations, recruitment coordination, business analysis, data work, and junior .NET roles.
